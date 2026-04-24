@@ -1,0 +1,108 @@
+<!DOCTYPE html>
+<html lang="hu">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Adatvédelmi Nyilatkozat – Defny Board Game Timer</title>
+  <style>
+    body { font-family: Arial, sans-serif; max-width: 800px; margin: 40px auto; padding: 0 20px; color: #333; line-height: 1.6; }
+    h1 { color: #1a1a2e; }
+    h2 { color: #16213e; margin-top: 30px; }
+    p, li { margin-bottom: 10px; }
+    a { color: #0066cc; }
+    .last-updated { color: #666; font-size: 0.9em; }
+    hr { margin: 40px 0; border: none; border-top: 1px solid #ddd; }
+  </style>
+</head>
+<body>
+
+<h1>Adatvédelmi Nyilatkozat</h1>
+<p class="last-updated">Utolsó frissítés: 2026. április 24.</p>
+
+<p>A <strong>Defny Board Game Timer</strong> alkalmazást (<em>hu.sagittariusa.dbgt</em>) egyéni fejlesztőként készítettem. Ez az oldal tájékoztatást nyújt arról, hogy az alkalmazás milyen adatokat gyűjt, azokat hogyan kezeli, és milyen jogok illetik meg a felhasználókat.</p>
+
+<h2>1. Gyűjtött adatok</h2>
+
+<h3>Google Sign-In</h3>
+<p>Az alkalmazás Google-fiókkal való bejelentkezést kínál. Bejelentkezéskor az alábbi adatokat kezeljük:</p>
+<ul>
+  <li>Megjelenített név (Google-profilnév)</li>
+  <li>E-mail cím</li>
+  <li>Google felhasználói azonosító</li>
+</ul>
+<p>Ezeket az adatokat kizárólag a játéktörténet azonosítására és szinkronizálására használjuk, és harmadik félnek nem adjuk át.</p>
+
+<h3>Játékadatok</h3>
+<p>Az alkalmazás az alábbi játékadatokat rögzíti és tárolja:</p>
+<ul>
+  <li>Játék neve, dátuma, időtartama</li>
+  <li>Játékosok nevei és idő-statisztikái</li>
+  <li>Pontozási adatok (opcionális)</li>
+</ul>
+<p>Ezek az adatok a felhasználó eszközén (lokálisan) és saját szerverünkön kerülnek tárolásra szinkronizáció céljából.</p>
+
+<h3>Kamera</h3>
+<p>Az alkalmazás kamera-hozzáférést kér QR-kód beolvasáshoz, amellyel más felhasználókkal lehet játékot megosztani. A kamera képeit az alkalmazás nem tárolja és nem küldi tovább.</p>
+
+<h2>2. Adattárolás</h2>
+
+<p>Az adatok két helyen tárolódnak:</p>
+<ul>
+  <li><strong>Lokálisan az eszközön:</strong> az alkalmazás belső tárhelyén (shared preferences), amely csak az alkalmazás számára hozzáférhető.</li>
+  <li><strong>Saját szerveren:</strong> a játéktörténet szinkronizálásához egy privát szerveren tároljuk az adatokat. A szerver nem harmadik fél felhőszolgáltatása.</li>
+</ul>
+
+<h2>3. Firebase</h2>
+
+<p>Az alkalmazás a Google Firebase szolgáltatást használja a Google Sign-In hitelesítéshez. A Firebase saját adatvédelmi irányelvei a következő oldalon érhetők el: <a href="https://firebase.google.com/support/privacy" target="_blank">https://firebase.google.com/support/privacy</a></p>
+
+<h2>4. Adatmegőrzés és törlés</h2>
+
+<p>A játéktörténetet maximum 100 bejegyzés tároljuk. A felhasználó az alkalmazáson belül bármikor törölhet egyedi játékokat, vagy kijelentkezhet, amivel a szinkronizálás leáll.</p>
+<p>Ha szeretné, hogy az összes tárolt adata törlésre kerüljön, kérjük, vegye fel velünk a kapcsolatot az alábbi e-mail-címen.</p>
+
+<h2>5. Adatok megosztása harmadik felekkel</h2>
+
+<p>Az alkalmazás <strong>nem ad el, nem ad bérbe, és nem oszt meg</strong> személyes adatot harmadik felekkel, kivéve a Google Firebase hitelesítési szolgáltatást.</p>
+<p>Az alkalmazás nem tartalmaz hirdetéseket és nem alkalmaz analitikai nyomkövetést.</p>
+
+<h2>6. Gyermekek adatvédelme</h2>
+
+<p>Az alkalmazás nem gyűjt szándékosan adatot 13 éven aluli gyermekektől. Ha tudomására jut, hogy gyermeke adatot adott meg, kérjük, vegye fel velünk a kapcsolatot.</p>
+
+<h2>7. Kapcsolat</h2>
+
+<p>Adatvédelmi kérdésekkel kapcsolatban kérjük, írjon az alábbi e-mail-címre:</p>
+<p><strong>komoroczy.ivan@gmail.com</strong></p>
+
+<hr>
+
+<h1>Privacy Policy (English)</h1>
+<p class="last-updated">Last updated: April 24, 2026</p>
+
+<p><strong>Defny Board Game Timer</strong> (<em>hu.sagittariusa.dbgt</em>) is developed by an individual developer. This page explains what data the app collects and how it is handled.</p>
+
+<h2>Information Collected</h2>
+<ul>
+  <li><strong>Google Sign-In:</strong> display name, email address, and Google user ID — used solely for game history synchronization.</li>
+  <li><strong>Game data:</strong> game name, date, duration, player names, time statistics, and optional scoring data.</li>
+  <li><strong>Camera:</strong> used only for QR code scanning to share games with other users. No images are stored or transmitted.</li>
+</ul>
+
+<h2>Data Storage</h2>
+<p>Data is stored locally on the device and on a private server for synchronization. No third-party cloud storage is used beyond Firebase Authentication.</p>
+
+<h2>Third-Party Services</h2>
+<p>The app uses Google Firebase for authentication. See <a href="https://firebase.google.com/support/privacy" target="_blank">Firebase Privacy Policy</a>. No ads, no analytics tracking.</p>
+
+<h2>Data Deletion</h2>
+<p>Users can delete individual game records within the app. To request full data deletion, contact us at <strong>komoroczy.ivan@gmail.com</strong>.</p>
+
+<h2>Children's Privacy</h2>
+<p>The app does not knowingly collect data from children under 13.</p>
+
+<h2>Contact</h2>
+<p><strong>komoroczy.ivan@gmail.com</strong></p>
+
+</body>
+</html>
